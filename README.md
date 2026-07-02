@@ -6,12 +6,12 @@
 
 Audit AI feedback loops for consent, sampling, and human review gaps. It solves review drift by turning plain-text plans into deterministic CI-friendly findings.
 
-## Input Contract 21
+## Input Contract
 
 Accepts feedback loop plan. The reader supports plain text, JSON, JSONL, and CSV so the
 tool can fit into scripts, CI jobs, and review exports.
 
-## CLI Walkthrough 21
+## CLI Walkthrough
 
 ```bash
 python -m pip install -e ".[dev]"
@@ -20,7 +20,7 @@ feedback-loop-check examples/sample.txt --json --fail-on medium
 python -m feedback_loop_check --help
 ```
 
-## Rule Surface 21
+## Rule Surface
 
 | Rule | Severity | Meaning |
 |---|---:|---|
@@ -28,7 +28,7 @@ python -m feedback_loop_check --help
 | `sample-all` | medium | all feedback is sampled |
 | `missing-review` | low | human review cadence missing |
 
-## Validation Notes 21
+## Validation Notes
 
 ```bash
 ruff check .
