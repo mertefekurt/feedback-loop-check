@@ -1,5 +1,7 @@
 # feedback-loop-check
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check feedback-loop-check`. This repository is archived.
+
 Audit AI feedback loops for consent, sampling, and human review gaps.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
